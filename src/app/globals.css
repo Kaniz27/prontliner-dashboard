@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  /* Font families */
+  --font-family-inter: var(--font-inter);
+
+  /* Colors */
+  --color-primary: #016966 !important;
+  --color-secondary: #2ca7ad !important;
+}
+
+body {
+  font-family: var(--font-family-inter);
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.bangla {
+  font-family: var(--font-family-bangla);
+  padding-right: 0 !important;
+}

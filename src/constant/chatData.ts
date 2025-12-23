@@ -1,0 +1,207 @@
+import { ChatDataTypes } from "../types";
+
+export const CHAT_DATA: ChatDataTypes[] = [
+  {
+    id: 1,
+    name: "Kaniz Fatema",
+    avatar: "https://i.pravatar.cc/150?img=1",
+    position: "Frontend Developer",
+    email: "kaniz@example.com",
+    phone: "+8801700000000",
+    bio: "Loves React and web development, focusing on modern frontend technologies.",
+    social: {
+      facebook: "https://facebook.com/kaniz",
+      twitter: "https://twitter.com/kaniz",
+      linkedin: "https://linkedin.com/in/kaniz",
+      github: "https://github.com/kaniz",
+    },
+    messages: [
+      {
+        from: "customer",
+        text: "Hi, I want to know the status of my order.",
+        timestamp: "2025-12-10T14:33:00Z",
+      },
+      {
+        from: "bot",
+        text: "Sure! Please provide me your order ID.",
+        timestamp: "2025-12-10T14:33:02Z",
+      },
+      {
+        from: "customer",
+        text: "Order ID is ORD-2211.",
+        timestamp: "2025-12-10T14:33:10Z",
+      },
+      {
+        from: "bot",
+        text: "Thank you! Fetching latest status...",
+        timestamp: "2025-12-10T14:33:12Z",
+      },
+    ],
+  },
+  {
+    id: 2,
+    name: "Hasib Rahman",
+    avatar: "https://i.pravatar.cc/150?img=2",
+    position: "Full Stack Developer",
+    email: "hasib@example.com",
+    phone: "+8801800000000",
+    bio: "Full stack developer skilled in React, Node.js, and database management.",
+    social: {
+      facebook: "https://facebook.com/hasib",
+      twitter: "https://twitter.com/hasib",
+      linkedin: "https://linkedin.com/in/hasib",
+      github: "https://github.com/hasib",
+    },
+    messages: [
+      {
+        from: "customer",
+        text: "Great! Do you have the tracking number?",
+        timestamp: "2025-12-10T14:34:40Z",
+      },
+      {
+        from: "seller",
+        text: "Yes, here it is: TRK-998822.",
+        timestamp: "2025-12-10T14:35:01Z",
+      },
+      {
+        from: "bot",
+        text: "Would you like me to track it for you?",
+        timestamp: "2025-12-10T14:35:05Z",
+      },
+    ],
+  },
+  {
+    id: 3,
+    name: "Cody Fisher",
+    avatar: "https://randomuser.me/api/portraits/men/32.jpg",
+    position: "Product Manager",
+    email: "cody@example.com",
+    phone: "+8801700000001",
+    bio: "Product manager, loves dashboards and data visualization.",
+    social: {
+      facebook: "https://facebook.com/cody",
+      twitter: "https://twitter.com/cody",
+      linkedin: "https://linkedin.com/in/cody",
+      github: "https://github.com/cody",
+    },
+    messages: [
+      {
+        from: "them",
+        text: "Hey! Can you review the dashboard for me?",
+        time: "Fri 3:30 PM",
+      },
+      {
+        from: "me",
+        text: "Sure, I’ll check the dashboard now.",
+        time: "Fri 3:45 PM",
+      },
+    ],
+  },
+  {
+    id: 4,
+    name: "Eleanor Pena",
+    avatar: "https://randomuser.me/api/portraits/women/44.jpg",
+    position: "Marketing Manager",
+    email: "eleanorpena@gmail.com",
+    phone: "+1 (555) 123-4567",
+    bio: "Marketing Manager with 5+ years of experience in digital campaigns, brand strategy, and team leadership.",
+    social: {
+      facebook: "https://facebook.com/eleanor",
+      twitter: "https://twitter.com/eleanor",
+      linkedin: "https://linkedin.com/in/eleanor",
+      github: "https://github.com/eleanor",
+    },
+    messages: [
+      {
+        from: "them",
+        text: "Project deadline feedback requested.",
+        time: "4:30 PM",
+      },
+      { from: "me", text: "Noted, will update.", time: "4:45 PM" },
+    ],
+  },
+  {
+    id: 5,
+    name: "Jacob Jones",
+    avatar: "https://randomuser.me/api/portraits/men/45.jpg",
+    position: "Finance Analyst",
+    email: "jacob@example.com",
+    phone: "+8801700000003",
+    bio: "Finance analyst with expertise in budget planning and reporting.",
+    social: {
+      facebook: "https://facebook.com/jacob",
+      twitter: "https://twitter.com/jacob",
+      linkedin: "https://linkedin.com/in/jacob",
+      github: "https://github.com/jacob",
+    },
+    messages: [
+      {
+        from: "them",
+        text: "Monthly report needs approval.",
+        time: "12:15 PM",
+      },
+      { from: "me", text: "I’ll review and send feedback.", time: "12:30 PM" },
+    ],
+  },
+  {
+    id: 6,
+    name: "Esther Howard",
+    avatar: "https://randomuser.me/api/portraits/women/50.jpg",
+    position: "Software Engineer",
+    email: "esther@example.com",
+    phone: "+8801800000004",
+    bio: "Software Engineer experienced in frontend and backend development with React and Node.js.",
+    social: {
+      facebook: "https://facebook.com/esther",
+      twitter: "https://twitter.com/esther",
+      linkedin: "https://linkedin.com/in/esther",
+      github: "https://github.com/esther",
+    },
+    messages: [
+      { from: "them", text: "Client feedback update.", time: "Yesterday" },
+      { from: "me", text: "Thanks! I’ll analyze.", time: "Yesterday" },
+    ],
+  },
+  {
+    id: 7,
+    name: "Jenny Wilson",
+    avatar: "https://randomuser.me/api/portraits/women/51.jpg",
+    position: "UI/UX Designer",
+    email: "jenny@example.com",
+    phone: "+8801700000005",
+    bio: "UI/UX designer creating intuitive interfaces and engaging user experiences.",
+    social: {
+      facebook: "https://facebook.com/jenny",
+      twitter: "https://twitter.com/jenny",
+      linkedin: "https://linkedin.com/in/jenny",
+      github: "https://github.com/jenny",
+    },
+    messages: [
+      {
+        from: "them",
+        text: "Sent updated designs for review.",
+        time: "25 Aug",
+      },
+      { from: "me", text: "Received, reviewing now.", time: "25 Aug" },
+    ],
+  },
+  {
+    id: 8,
+    name: "Kristin Watson",
+    avatar: "https://randomuser.me/api/portraits/women/52.jpg",
+    position: "Operations Manager",
+    email: "kristin@example.com",
+    phone: "+8801800000006",
+    bio: "Operations manager overseeing daily activities and team coordination.",
+    social: {
+      facebook: "https://facebook.com/kristin",
+      twitter: "https://twitter.com/kristin",
+      linkedin: "https://linkedin.com/in/kristin",
+      github: "https://github.com/kristin",
+    },
+    messages: [
+      { from: "them", text: "Shared notes on last meeting.", time: "25 Aug" },
+      { from: "me", text: "Thanks, I’ll review.", time: "25 Aug" },
+    ],
+  },
+];

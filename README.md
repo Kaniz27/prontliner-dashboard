@@ -1,0 +1,32 @@
+## `All Pages`
+
+    -[x] Dashbooard
+    -[x] voice agent
+    -[x] voice library
+    -[x] unpublished agent
+    -[x] published agent
+    -[x] system training
+    -[x] number list - agent name should be change
+    -[ ] call logs - should be in report if voice then voice also
+    -[x] call logs stats
+    -[x] invoice - logo should be update by provided logo
+    -[ ] report
+    -[x] support
+    -[x] setting - billing monthly usage should dashboard total duration
+    -[x] logout
+    -[ ] profile 
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
+    -[x]
